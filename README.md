@@ -10,25 +10,15 @@ Next.js/TypeScript on the web, with the occasional detour into hardware when the
 
 ## Current Projects
 
-### kaze — a small, fast terminal for Claude Code, in Go · [site](https://beefysalad.github.io/kaze-terminal/) · [repo](https://github.com/beefysalad/kaze-terminal)
+<img src="logos/kaze.svg" width="28" align="center" alt="" />&nbsp; **kaze** · a small, fast terminal for Claude Code · [site](https://beefysalad.github.io/kaze-terminal/) · [repo](https://github.com/beefysalad/kaze-terminal)
 
-風 "wind". My own terminal, built for working in Claude Code all day: a sidebar of sessions, a nudge when a session needs me or is done, and not much else. Go with Gio, draws only the rows that changed, so an idle window sits at 0.0% CPU and 99% of frames in a streamed Claude Code reply drew in 5.1 ms or less (measured on Windows). Runs on Windows and macOS.
+<img src="logos/shima.svg" width="28" align="center" alt="" />&nbsp; **Shima** · a free Dynamic Island for the MacBook notch · [site](https://beefysalad.github.io/Shima/) · [repo](https://github.com/beefysalad/Shima)
 
-### Shima — a free Dynamic Island for the MacBook notch · [site](https://beefysalad.github.io/Shima/) · [repo](https://github.com/beefysalad/Shima)
+<img src="logos/fern.svg" width="28" align="center" alt="" />&nbsp; **Fern** · tasks, calendar, habits, money and notes on one calm page · [site](https://fernlife.site) · [repo](https://github.com/beefysalad/fern)
 
-島 "island". Hover the notch and a small island springs out with Spotify now-playing, a Calendar and Reminders tab, a camera mirror, and Bluetooth device banners when AirPods connect. Native Swift and SwiftUI in a non-activating panel, SwiftPM only, no third-party dependencies, event-driven with no polling while idle.
+<img src="logos/rallyhub.svg" width="28" align="center" alt="" />&nbsp; **RallyHub** · pickleball court booking and venue management · [site](https://rallyhub-two.vercel.app) · [repo](https://github.com/picklebooking/rallyhubv2)
 
-### Wanderly — live at [wanderly.quest](https://wanderly.quest)
-
-Groups planning a trip need one shared source of truth for the itinerary, activities, and who-owes-who on expenses — instead of a group chat and five different spreadsheets. Next.js 15 App Router, service/repository-layered API, Prisma/Postgres, Firebase auth plus a signed guest-token flow so non-account members can still view and edit their group, and Socket.IO for live updates when someone adds an activity or logs an expense.
-
-### Penni — personal finance, web + mobile on one API. Web live at [Penni](https://penni-finance.vercel.app)
-
-Split into three repos (mobile, web, API) so the same Clerk-authenticated backend serves an Expo/React Native app and a Next.js 16 web client without duplicating business logic. Web side runs TanStack Query, Radix/shadcn, and Zod-validated forms; mobile runs Nativewind and Expo Router.
-
-### Tempo — gamified Pomodoro planner, live at [tempo.qpon](https://tempo.qpon)
-
-A study timer that actually gets used: three focus/break intervals (Blitz/Focus/Deep), XP and levels per session, and streaks tracked in the user's local timezone so they don't break from a timezone bug instead of an actual missed day. Next.js 16, Prisma/Postgres, Clerk.
+<img src="logos/wanderly.svg" width="28" align="center" alt="" />&nbsp; **Wanderly** · group trips with a shared itinerary and split expenses · [site](https://wanderly.quest)
 
 ## Stack
 
