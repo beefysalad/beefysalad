@@ -10,7 +10,7 @@ Next.js/TypeScript on the web, with the occasional detour into hardware when the
 
 ## Current Projects
 
-<img src="logos/kaze.svg" width="28" align="center" alt="" />&nbsp; **kaze** · a small, fast terminal for Claude Code · [site](https://beefysalad.github.io/kaze-terminal/) · [repo](https://github.com/beefysalad/kaze-terminal)
+<img src="logos/kaze-cut.svg" width="28" align="center" alt="" />&nbsp; **kaze** · a small, fast terminal for Claude Code · [site](https://beefysalad.github.io/kaze-terminal/) · [repo](https://github.com/beefysalad/kaze-terminal)
 
 <img src="logos/shima.svg" width="28" align="center" alt="" />&nbsp; **Shima** · a free Dynamic Island for the MacBook notch · [site](https://beefysalad.github.io/Shima/) · [repo](https://github.com/beefysalad/Shima)
 
