@@ -26,7 +26,7 @@ Next.js/TypeScript on the web, with the occasional detour into hardware when the
   <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,nextjs,react,tailwind,nodejs,nestjs,express,fastapi,postgres,mysql,mongodb,prisma,redis,firebase,git,github,vercel,arduino&theme=dark" alt="Stack" />
 </p>
 
-AI tooling day to day: Claude, Codex — not just for show.
+I use <img src="logos/claude.svg" width="20" align="center" alt="" /> Claude and <img src="logos/codex.svg" width="20" align="center" alt="" /> Codex every day.
 
 <div align="center">
 
